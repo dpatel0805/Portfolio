@@ -100,7 +100,7 @@ const work = {
     "process": "Designed and developed an interactive simulation model with adjustable variables representing celebrity traits, fan characteristics, and environmental influences.",
     "outcome": "The project was presented as a research study and supported by quantitative simulation results.",
     "video": "Research",
-    "github": "https://github.com/Dpatel0805693/When-Fans-get-too-attached"
+    "github": "https://github.com/dpatel0805/When-Fans-get-too-attached"
   },
   "Tampa City Ballet": {
     "type": "UI/UX Redesign",
@@ -130,12 +130,21 @@ const work = {
     "process": "Our team designed a full-stack system that detects vehicle entry and exit events using computer vision.",
     "outcome": "The system demonstrated reliable communication between hardware, backend services, database infrastructure, and the user-facing dashboard.",
     "video": "Parking",
-    "github": "https://github.com/imranali17689/Sensors",
+    "github": "https://github.com/dpatel0805/Open-Spot---Smart-Parking-System",
     "links": [
       {
         "title": "Project Report",
         "url": "https://www.canva.com/design/DAHIKmuaeOE/3MMok8gMN3CDcSp_-C_I-w/edit"
       }
     ]
+  },
+  "Personal Website": {
+    "type": "Portfolio · Design & development",
+    "overview": "My earlier portfolio brings my work together through an interactive digital experience.",
+    "tools": "Next.js, React, TypeScript, Tailwind CSS, Framer Motion, Figma",
+    "process": "I designed and developed the responsive site, translating ideas into reusable components and interactive navigation.",
+    "outcome": "A portfolio exploring how movement, layout, and storytelling can bring creative and technical work together.",
+    "github": "https://github.com/dpatel0805/Personal-Website",
+    "links": [{"title": "Visit the earlier portfolio", "url": "https://dsite-3b4w.vercel.app/"}]
   }
 }

@@ -1,7 +1,7 @@
 const {animate,springValue,inView,stagger}=Motion
 const reduce=matchMedia('(prefers-reduced-motion: reduce)')
 const desktop=matchMedia('(hover:hover) and (pointer:fine) and (min-width:761px)')
-const labels={'OpenSpot':['Computer vision','Dashboard','Full stack'],'Tampa City Ballet':['UI/UX','Wireframes','Web design'],'When Fans Get Too Attached':['Python','Simulation','Research']}
+const labels={'OpenSpot':['Computer vision','Dashboard','Full stack'],'Tampa City Ballet':['UI/UX','Wireframes','Web design'],'When Fans Get Too Attached':['Python','Simulation','Research'],'Personal Website':['Web design','Development','Interaction']}
 const float=document.createElement('div')
 float.className='tags floating'
 float.setAttribute('aria-hidden','true')
@@ -24,7 +24,7 @@ function wire(b){
  const html=[n,...tags].map(t=>'<span>'+t+'</span>').join('')
  b.setAttribute('aria-label',[n,...tags].join(', '))
  if(labels[n])b.insertAdjacentHTML('beforeend','<span class="tags">'+html+'</span>')
- if(labels[n])b.insertAdjacentHTML('beforeend','<span class="caption">'+n+'<small>'+({'OpenSpot':'Full-stack engineering · Computer vision','Tampa City Ballet':'Product design · UX research','When Fans Get Too Attached':'Research & development · Simulation'})[n]+'</small></span>')
+ if(labels[n])b.insertAdjacentHTML('beforeend','<span class="caption">'+n+'<small>'+({'OpenSpot':'Full-stack engineering · Computer vision','Tampa City Ballet':'Product design · UX research','When Fans Get Too Attached':'Research & development · Simulation','Personal Website':'Web design · Creative development'})[n]+'</small></span>')
  b.onpointerenter=e=>{
  if(!desktop.matches||modal.open||e.pointerType==='touch')return
  document.body.classList.add('tracking');active=b;float.innerHTML=html;track(e)
