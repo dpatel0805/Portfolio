@@ -129,3 +129,27 @@ h2 em{margin-left:8px;font:italic 1.05rem Georgia;color:#737370;letter-spacing:-
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .notes #flower ellipse{transform-box:view-box;transform-origin:0 0}
+
+
+/* Editorial accents and hierarchy */
+:root { --accent: #744059; --accent-dark: #5d2f46; }
+h2 { color: var(--accent-dark); }
+.lead { color: var(--accent-dark); }
+.impact-stats { margin-top: 40px; margin-bottom: 0; }
+.impact-stats > div { font-size: 1.48rem; font-weight: 650; color: var(--accent-dark); }
+.skills-stats { margin-top: 30px; padding-top: 22px; border-top: 1px solid #dededb; margin-bottom: 0; }
+.skills-stats > div { font-size: 1rem; font-weight: 600; color: #252225; letter-spacing: -.015em; }
+.skills-stats small { margin-top: 8px; }
+.stats small { font-weight: 400; color: #676167; letter-spacing: -.01em; }
+nav a.source-link { display: inline-flex; width: auto; gap: 9px; padding: 0 16px; color: var(--accent-dark); }
+nav a.source-link span { font-size: .9rem; }
+.portfolio-cover { background: #e8e1e4; color: #38252f; text-align: left; padding: 8%; place-items: stretch; display: flex; flex-direction: column; justify-content: space-between; }
+.portfolio-cover-label, .portfolio-cover-foot { font-size: clamp(.7rem, 2.4cqw, .9rem); letter-spacing: .08em; text-transform: uppercase; }
+.portfolio-cover-title { font: 500 clamp(2.3rem, 9cqw, 4.8rem)/.98 Georgia, serif; letter-spacing: -.055em; }
+.portfolio-cover-title em { font-weight: 400; color: #744059; }
+@media(max-width: 560px) {
+ .skills-stats { grid-template-columns: 1fr; gap: 16px; }
+ .skills-stats small { margin-top: 3px; }
+}
+
+.cover.portfolio-cover { filter: none; }
