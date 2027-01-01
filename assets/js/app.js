@@ -1,10 +1,45 @@
 const jobs=[
-['Junior Web Developer & Designer','University of Tampa · Dec 2024 – Dec 2026','I built pages and forms for 15+ departments in the Office of Marketing and Communications. I also reorganized content during site migrations, tested navigation and fixed broken links.'],
-['Math & Computer Science Peer Tutor','University of Tampa · Jan 2024 – Dec 2026','I worked with 20+ students each week across five courses, helping them debug programs and reason through algorithms and math problems.'],
-['Social Media Manager','Girls Who Code · Aug 2024 – Dec 2026','I designed graphics and scheduled posts across three platforms for 15+ coding workshops and campus events.'],
-['Supplemental Instructor','University of Tampa · Jan – May 2024','I helped students practice math concepts and work through problems step by step.']]
+{
+ title:'Junior Web Developer & Designer',
+ organization:'University of Tampa · Office of Marketing and Communications · Dec 2024 – Dec 2026',
+ bullets:[
+ 'Developed and optimized websites for 15+ university departments using HTML5, CSS3, Adobe Creative Cloud, and Adobe Experience Manager (AEM), supporting front-end development, content management, and website performance.',
+ 'Designed and implemented webpages and Formstack digital forms, improving UI/UX, navigation, and information architecture.',
+ 'Used Salesforce Experience Cloud to manage and update digital content, maintain consistent branding, and support user-friendly experiences across university web platforms.',
+ 'Supported website migrations and quality assurance (QA) through content restructuring, functional testing, broken-link audits, and troubleshooting.',
+ 'Contributed to digital marketing and communications by managing branded web content, developing promotional pages, and maintaining consistent messaging across university websites.'
+ ],
+ skills:'HTML5 · CSS3 · Adobe Experience Manager (AEM) · Salesforce Experience Cloud · Formstack · UI/UX · QA · Digital Marketing'
+},
+{
+ title:'Math & Computer Science Peer Tutor',
+ organization:'UTampa Center for Mathematics · University of Tampa · Jan 2024 – Dec 2026',
+ bullets:[
+ 'Provided individual and group tutoring in mathematics and computer science courses.',
+ 'Simplified complex concepts and supported students in developing confidence, problem-solving abilities, and academic success.'
+ ],
+ skills:'Problem Solving · Debugging · Technical Communication · Analytical Thinking'
+},
+{
+ title:'Social Media Manager',
+ organization:'Girls Who Code · Aug 2024 – Dec 2026',
+ bullets:[
+ 'Created and managed social media content and marketing campaigns to promote events and increase student engagement.',
+ 'Collaborated on outreach initiatives and analyzed engagement metrics to strengthen content strategy and community growth.'
+ ],
+ skills:'Content Strategy · Graphic Design · Digital Marketing · Community Engagement'
+},
+{
+ title:'Supplemental Instructor',
+ organization:'UTampa College of Social Sciences, Mathematics & Education · Jan 2024 – May 2024',
+ bullets:[
+ 'Assisted the professor during College Algebra classes and supported students through personalized guidance and test corrections.',
+ 'Reinforced key mathematical concepts to help students strengthen their understanding and academic performance.'
+ ],
+ skills:'Mathematics · Instruction · Problem Solving · Mentorship · Communication'
+}]
 const $=s=>document.querySelector(s)
-$('#jobs').innerHTML=jobs.map(([name,date,info])=>'<details><summary>'+name+'<small>'+date+'</small></summary><p>'+info+'</p></details>').join('')
+$('#jobs').innerHTML=jobs.map(({title,organization,bullets,skills})=>'<details><summary>'+title+'<small>'+organization+'</small></summary><ul style="margin: 14px 0 0; padding-left: 1.3rem; color: #696967; line-height: 1.6;">'+bullets.map(item=>'<li style="margin-bottom: .7rem;">'+item+'</li>').join('')+'</ul><p><strong>Skills</strong> · '+skills+'</p></details>').join('')
 const collection=[
 ['Self Portrait',1,'Vector illustration','Illustrator','SelfPortrait2.webp'],
 ['Stranger Things',1,'Photo composite','Photoshop','StrangerThings3.webp'],
