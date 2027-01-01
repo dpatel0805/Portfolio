@@ -1,13 +1,4 @@
 const jobs=[
-<<<<<<< Updated upstream
-=======
-<<<<<<< HEAD
-['Junior Web Developer & Designer','University of Tampa · Dec 2024 – Dec 2026','I built pages and forms for 15+ departments in the Office of Marketing and Communications. I also reorganized content during site migrations, tested navigation and fixed broken links.'],
-['Math & Computer Science Peer Tutor','University of Tampa · Jan 2024 – Dec 2026','I worked with 20+ students each week across five courses, helping them debug programs and reason through algorithms and math problems.'],
-['Social Media Manager','Girls Who Code · Aug 2024 – Dec 2026','I designed graphics and scheduled posts across three platforms for 15+ coding workshops and campus events.'],
-['Supplemental Instructor','University of Tampa · Jan 2024 – May 2024','I helped students practice math concepts and work through problems step by step.']]
-=======
->>>>>>> Stashed changes
 {
  title:'Junior Web Developer & Designer',
  organization:'University of Tampa · Office of Marketing and Communications · Dec 2024 – Dec 2026',
@@ -47,10 +38,6 @@ const jobs=[
  ],
  skills:'Mathematics · Instruction · Problem Solving · Mentorship · Communication'
 }]
-<<<<<<< Updated upstream
-=======
->>>>>>> 61940ad631ddb5ad698efe3e941bf2bbd1056cd8
->>>>>>> Stashed changes
 const $=s=>document.querySelector(s)
 $('#jobs').innerHTML=jobs.map(({title,organization,bullets,skills})=>'<details><summary>'+title+'<small>'+organization+'</small></summary><ul style="margin: 14px 0 0; padding-left: 1.3rem; color: #696967; line-height: 1.6;">'+bullets.map(item=>'<li style="margin-bottom: .7rem;">'+item+'</li>').join('')+'</ul><p><strong>Skills</strong> · '+skills+'</p></details>').join('')
 const collection=[
