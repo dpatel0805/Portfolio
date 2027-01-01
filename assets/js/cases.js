@@ -30,5 +30,5 @@ function caseStudy(name,p,media,links){
  const s=studies[name]
  const block=(title,text)=>'<h3>'+title+'</h3><p>'+text+'</p>'
  const visuals=s.images.map(([file,caption])=>'<figure><img src="assets/images/'+file+'" alt="'+caption+'"><figcaption>'+caption+'</figcaption></figure>').join('')
- return '<h2 id="project">'+name+'</h2><small>'+s.type+'</small>'+block('The problem',s.problem)+block('My contribution',s.role)+block('Design & implementation',s.process)+'<small class="tools">'+p.tools+'</small>'+visuals+(s.demo?'<figure>'+media+'<figcaption>'+s.demo+'</figcaption></figure>':'')+block('Outcome',s.outcome)+'<div class="sources">'+links.map(l=>'<a href="'+l.url+'" target="_blank" rel="noopener">'+l.title+'</a>').join('')+'</div>'
+ return '<h2 id="project">'+name+'</h2><small>'+s.type+'</small>'+block('Overview',p.overview)+block('The problem',s.problem)+block('My contribution',s.role)+block('Tools used',p.tools)+block('Process',s.process)+visuals+(s.demo?'<figure>'+media+'<figcaption>'+s.demo+'</figcaption></figure>':'')+block('Outcome',s.outcome)+'<div class="sources">'+links.map(l=>'<a href="'+l.url+'" target="_blank" rel="noopener">'+l.title+'</a>').join('')+'</div>'
 }
